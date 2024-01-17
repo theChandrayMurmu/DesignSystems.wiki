@@ -1,0 +1,1 @@
+Add footer to redirect to breadcrum to all the other pages.
